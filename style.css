@@ -1,0 +1,385 @@
+/* ================= VARIABLES & RESET ================= */
+:root {
+  --bg-dark: #0b0e14;
+  --bg-card: #131823;
+  --bg-card-hover: #1a2130;
+  --nasa-blue: #0b3d91;
+  --nasa-red: #fc3d21;
+  --text-white: #ffffff;
+  --text-gray: #a5b0c6;
+  --border-color: rgba(255, 255, 255, 0.1);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg-dark);
+  color: var(--text-white);
+  font-family: 'Inter', sans-serif;
+  line-height: 1.6;
+}
+
+h1, h2, h3, .logo {
+  font-family: 'Space Grotesk', sans-serif;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.container {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* ================= NAVBAR ================= */
+.navbar {
+  background-color: rgba(11, 14, 20, 0.95);
+  border-bottom: 1px solid var(--border-color);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 70px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.nasa-badge {
+  background-color: var(--nasa-blue);
+  color: var(--text-white);
+  padding: 4px 10px;
+  border-radius: 4px;
+  letter-spacing: 1px;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 28px;
+}
+
+.nav-links a {
+  color: var(--text-gray);
+  font-size: 0.95rem;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.nav-links a:hover {
+  color: var(--text-white);
+}
+
+/* ================= HERO SECTION ================= */
+.hero {
+  background: 
+    linear-gradient(to right, rgba(11, 14, 20, 0.95) 35%, rgba(11, 14, 20, 0.4)),
+    url('https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+  padding: 100px 0;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.hero-content {
+  max-width: 650px;
+}
+
+.hero h1 {
+  font-size: 2.75rem;
+  line-height: 1.15;
+  margin: 16px 0;
+}
+
+.hero p {
+  color: var(--text-gray);
+  font-size: 1.1rem;
+  margin-bottom: 28px;
+}
+
+/* ================= TAGS & BUTTONS ================= */
+.tag {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 1.2px;
+  padding: 4px 10px;
+  border-radius: 3px;
+}
+
+.tag-red {
+  background-color: var(--nasa-red);
+  color: var(--text-white);
+}
+
+.tag-blue {
+  background-color: var(--nasa-blue);
+  color: var(--text-white);
+}
+
+.btn-primary {
+  display: inline-block;
+  background-color: var(--nasa-red);
+  color: var(--text-white);
+  padding: 12px 24px;
+  border-radius: 4px;
+  font-weight: 600;
+  transition: background-color 0.2s;
+}
+
+.btn-primary:hover {
+  background-color: #d93018;
+}
+
+.btn-outline {
+  display: inline-block;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  padding: 9px 18px;
+  border-radius: 4px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  white-space: nowrap;
+  transition: all 0.2s;
+}
+
+.btn-outline:hover {
+  background-color: var(--text-white);
+  color: var(--bg-dark);
+}
+
+/* ================= SECTIONS ================= */
+.section {
+  padding: 64px 0;
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  border-bottom: 1px solid var(--border-color);
+  padding-bottom: 14px;
+  margin-bottom: 32px;
+}
+
+.section-header h2 {
+  font-size: 1.85rem;
+}
+
+.subtitle {
+  font-size: 0.8rem;
+  letter-spacing: 1.5px;
+  color: var(--nasa-red);
+  font-weight: 600;
+}
+
+/* ================= NEWS GRID ================= */
+.news-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.news-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.25s, background-color 0.25s;
+}
+
+.news-card:hover {
+  transform: translateY(-5px);
+  background-color: var(--bg-card-hover);
+}
+
+.news-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.card-body {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.category {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+  color: #6ea8fe;
+  margin-bottom: 8px;
+}
+
+.card-body h3 {
+  font-size: 1.2rem;
+  line-height: 1.35;
+  margin-bottom: 10px;
+}
+
+.card-body p {
+  color: var(--text-gray);
+  font-size: 0.92rem;
+  margin-bottom: 20px;
+  flex: 1;
+}
+
+.card-footer {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.78rem;
+  color: var(--text-gray);
+  border-top: 1px solid var(--border-color);
+  padding-top: 12px;
+}
+
+/* ================= UPCOMING EVENTS ================= */
+.events-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.event-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 20px 24px;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  transition: background-color 0.2s;
+}
+
+.event-card:hover {
+  background-color: var(--bg-card-hover);
+}
+
+.event-live {
+  border-left: 4px solid var(--nasa-red);
+}
+
+.event-date {
+  text-align: center;
+  min-width: 65px;
+  padding-right: 20px;
+  border-right: 1px solid var(--border-color);
+}
+
+.event-date .month {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--nasa-red);
+}
+
+.event-date .day {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+.event-info {
+  flex: 1;
+}
+
+.event-info h3 {
+  font-size: 1.2rem;
+  margin: 6px 0 4px;
+}
+
+.event-info p {
+  color: var(--text-gray);
+  font-size: 0.9rem;
+}
+
+.live-badge {
+  display: inline-block;
+  background-color: rgba(252, 61, 33, 0.15);
+  color: #ff6b57;
+  border: 1px solid var(--nasa-red);
+  font-size: 0.72rem;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 3px;
+}
+
+/* ================= FOOTER ================= */
+.footer {
+  background-color: #06080c;
+  border-top: 1px solid var(--border-color);
+  padding: 32px 0;
+  margin-top: 40px;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: var(--text-gray);
+  font-size: 0.9rem;
+}
+
+/* ================= RESPONSIVE DESIGN ================= */
+@media (max-width: 900px) {
+  .news-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 650px) {
+  .nav-links {
+    display: none;
+  }
+
+  .hero h1 {
+    font-size: 2rem;
+  }
+
+  .news-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .event-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .event-date {
+    border-right: none;
+    border-bottom: 1px solid var(--border-color);
+    padding: 0 0 10px 0;
+    display: flex;
+    gap: 8px;
+    align-items: baseline;
+  }
+
+  .footer-content {
+    flex-direction: column;
+    gap: 8px;
+    text-align: center;
+  }
+}
