@@ -1,0 +1,127 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Poppins:wght@400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #050b18;
+    color: white;
+    font-family: 'Poppins', sans-serif;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* NAVBAR */
+.navbar {
+    background: #030916;
+    padding: 15px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid #26364d;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 25px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.logo img {
+    width: 48px;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    font-size: 13px;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: #4da3ff;
+}
+
+/* HOME */
+.hero {
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    padding: 8%;
+    background:
+    linear-gradient(90deg, rgba(0,0,0,.9), rgba(0,0,0,.2)),
+    url("https://images.unsplash.com/photo-1462331940025-496dfbfc7564?w=1800")
+    center/cover;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.hero-content p:first-child {
+    color: #4da3ff;
+    letter-spacing: 4px;
+}
+
+.hero h1 {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: clamp(60px, 10vw, 110px);
+    line-height: .95;
+    margin: 20px 0;
+}
+
+.hero-content p {
+    line-height: 1.8;
+    color: #c4d0df;
+}
+
+.btn {
+    display: inline-block;
+    background: #4da3ff;
+    color: #06101f;
+    padding: 15px 25px;
+    margin-top: 25px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+/* COMMON SECTION */
+.section {
+    padding: 100px 8%;
+}
+
+.heading {
+    text-align: center;
+    margin-bottom: 65px;
+}
+
+.heading p {
+    color: #4da3ff;
+    letter-spacing: 3px;
+    font-size: 12px;
+}
+
+.heading h2 {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 65px;
+    margin-top: 10px;
+}
